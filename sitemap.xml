@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+    
+    <!-- Ana Sayfa -->
+    <url>
+        <loc>https://chronixy.com/</loc>
+        <lastmod><?php echo date('Y-m-d'); ?></lastmod>
+        <changefreq>daily</changefreq>
+        <priority>1.0</priority>
+        <xhtml:link rel="alternate" hreflang="en" href="https://chronixy.com/?lang=en"/>
+        <xhtml:link rel="alternate" hreflang="tr" href="https://chronixy.com/?lang=tr"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://chronixy.com/?lang=es"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://chronixy.com/"/>
+        <image:image>
+            <image:loc>https://chronixy.com/assets/og-image.jpg</image:loc>
+            <image:title>Chronixy - AI-Powered Journal Analysis Platform</image:title>
+            <image:caption>Transform your journaling experience with AI-powered analysis</image:caption>
+        </image:image>
+    </url>
+    
+    <!-- İngilizce Ana Sayfa -->
+    <url>
+        <loc>https://chronixy.com/?lang=en</loc>
+        <lastmod><?php echo date('Y-m-d'); ?></lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.9</priority>
+        <xhtml:link rel="alternate" hreflang="en" href="https://chronixy.com/?lang=en"/>
+        <xhtml:link rel="alternate" hreflang="tr" href="https://chronixy.com/?lang=tr"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://chronixy.com/?lang=es"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://chronixy.com/"/>
+    </url>
+    
+    <!-- Türkçe Ana Sayfa -->
+    <url>
+        <loc>https://chronixy.com/?lang=tr</loc>
+        <lastmod><?php echo date('Y-m-d'); ?></lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.9</priority>
+        <xhtml:link rel="alternate" hreflang="en" href="https://chronixy.com/?lang=en"/>
+        <xhtml:link rel="alternate" hreflang="tr" href="https://chronixy.com/?lang=tr"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://chronixy.com/?lang=es"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://chronixy.com/"/>
+    </url>
+    
+    <!-- İspanyolca Ana Sayfa -->
+    <url>
+        <loc>https://chronixy.com/?lang=es</loc>
+        <lastmod><?php echo date('Y-m-d'); ?></lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.9</priority>
+        <xhtml:link rel="alternate" hreflang="en" href="https://chronixy.com/?lang=en"/>
+        <xhtml:link rel="alternate" hreflang="tr" href="https://chronixy.com/?lang=tr"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://chronixy.com/?lang=es"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://chronixy.com/"/>
+    </url>
+    
+    <!-- Giriş Sayfası -->
+    <url>
+        <loc>https://chronixy.com/login.php</loc>
+        <lastmod><?php echo date('Y-m-d'); ?></lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    
+    <!-- Kayıt Sayfası -->
+    <url>
+        <loc>https://chronixy.com/register.php</loc>
+        <lastmod><?php echo date('Y-m-d'); ?></lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    
+    <!-- İletişim Sayfası -->
+    <url>
+        <loc>https://chronixy.com/contact.php</loc>
+        <lastmod><?php echo date('Y-m-d'); ?></lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.6</priority>
+    </url>
+    
+    <!-- Gizlilik Politikası -->
+    <url>
+        <loc>https://chronixy.com/privacy.php</loc>
+        <lastmod><?php echo date('Y-m-d'); ?></lastmod>
+        <changefreq>yearly</changefreq>
+        <priority>0.4</priority>
+    </url>
+    
+    <!-- Kullanım Şartları -->
+    <url>
+        <loc>https://chronixy.com/terms.php</loc>
+        <lastmod><?php echo date('Y-m-d'); ?></lastmod>
+        <changefreq>yearly</changefreq>
+        <priority>0.4</priority>
+    </url>
+    
+    <!-- Yardım Sayfası -->
+    <url>
+        <loc>https://chronixy.com/help.php</loc>
+        <lastmod><?php echo date('Y-m-d'); ?></lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.5</priority>
+    </url>
+    
+    <!-- SSS Sayfası -->
+    <url>
+        <loc>https://chronixy.com/faq.php</loc>
+        <lastmod><?php echo date('Y-m-d'); ?></lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.5</priority>
+    </url>
+    
+    <!-- Blog/İçerik Sayfaları (Gelecekte eklenebilir) -->
+    <url>
+        <loc>https://chronixy.com/blog/</loc>
+        <lastmod><?php echo date('Y-m-d'); ?></lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.6</priority>
+    </url>
+    
+    <!-- Özellikler Sayfası -->
+    <url>
+        <loc>https://chronixy.com/features/</loc>
+        <lastmod><?php echo date('Y-m-d'); ?></lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    
+    <!-- Fiyatlandırma Sayfası -->
+    <url>
+        <loc>https://chronixy.com/pricing/</loc>
+        <lastmod><?php echo date('Y-m-d'); ?></lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    
+    <!-- API Dokümantasyonu -->
+    <url>
+        <loc>https://chronixy.com/api/</loc>
+        <lastmod><?php echo date('Y-m-d'); ?></lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.5</priority>
+    </url>
+    
+</urlset>

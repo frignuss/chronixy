@@ -1,0 +1,92 @@
+User-agent: *
+Allow: /
+
+# Ana sayfa ve önemli sayfalar
+Allow: /index.php
+Allow: /login.php
+Allow: /register.php
+Allow: /contact.php
+Allow: /privacy.php
+Allow: /terms.php
+Allow: /help.php
+Allow: /faq.php
+
+# Dil parametreli sayfalar
+Allow: /?lang=en
+Allow: /?lang=tr
+Allow: /?lang=es
+
+# Statik dosyalar
+Allow: /assets/
+Allow: /css/
+Allow: /js/
+Allow: /images/
+Allow: /uploads/
+
+# Admin ve özel sayfaları engelle
+Disallow: /admin/
+Disallow: /dashboard.php
+Disallow: /journal.php
+Disallow: /entries.php
+Disallow: /ai-chat.php
+Disallow: /analytics.php
+Disallow: /profile.php
+Disallow: /logout.php
+Disallow: /debug.php
+Disallow: /debug-api.php
+Disallow: /test.php
+Disallow: /test-*.html
+Disallow: /test-*.php
+
+# Sistem dosyalarını engelle
+Disallow: /config.php
+Disallow: /includes/
+Disallow: /*.sql
+Disallow: /*.log
+Disallow: /maintenance.flag
+Disallow: /maintenance.html
+
+# Geçici dosyaları engelle
+Disallow: /tmp/
+Disallow: /cache/
+Disallow: /logs/
+
+# Sitemap konumu
+Sitemap: https://chronixy.com/sitemap.xml
+
+# Crawl-delay (isteğe bağlı)
+Crawl-delay: 1
+
+# Özel botlar için kurallar
+User-agent: Googlebot
+Allow: /
+Crawl-delay: 0
+
+User-agent: Bingbot
+Allow: /
+Crawl-delay: 1
+
+User-agent: facebookexternalhit
+Allow: /
+
+User-agent: Twitterbot
+Allow: /
+
+User-agent: LinkedInBot
+Allow: /
+
+# Kötü niyetli botları engelle
+User-agent: AhrefsBot
+Disallow: /
+
+User-agent: MJ12bot
+Disallow: /
+
+User-agent: DotBot
+Disallow: /
+
+User-agent: SemrushBot
+Disallow: /
+
+User-agent: AhrefsSiteAudit
+Disallow: /
